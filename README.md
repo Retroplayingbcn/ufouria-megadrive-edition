@@ -2,7 +2,7 @@
 
 Port no oficial de **Ufouria: The Saga** (NES) para **Mega Drive / Genesis**. Se distribuye como parche: **no incluye ninguna ROM**, necesitas tus propias copias.
 
-**[⬇ Descargar la v1.0](https://github.com/Retroplayingbcn/ufouria-megadrive-edition/releases/tag/v1.0)** · [Vídeo](https://youtu.be/P43AG4yGhZM) · [English](#english)
+**[⬇ Descargar la v1.0](https://github.com/Retroplayingbcn/ufouria-megadrive-edition/releases/tag/v1.0)** · [Artículo en la web](https://www.retroplayingbcn.es/2026/12/ufouria-mega-drive-port-castellano.html) · [Vídeo](https://youtu.be/P43AG4yGhZM) · [English](#english)
 
 [![Vídeo de Ufouria en Mega Drive](https://img.youtube.com/vi/P43AG4yGhZM/hqdefault.jpg)](https://youtu.be/P43AG4yGhZM)
 
